@@ -2,13 +2,13 @@
   "service_id": "chatgpt",
   "doc_type": "privacy_policy",
   "name": "ChatGPT Privacy Policy",
-  "generated_at": "2026-11-28T23:30:44+00:00",
+  "generated_at": "2026-11-29T17:33:23+00:00",
   "mode_requested": "semantic",
   "mode_used": "semantic",
   "provenance": {
     "old": {
-      "fetched_at": "2026-11-28T15:18:43+00:00",
-      "content_sha256": "494f918dcf0f3c6bca38241fc5dc1f1c0bc8e58871691dd65c5b1dee3c9d2558",
+      "fetched_at": "2026-11-28T23:30:37+00:00",
+      "content_sha256": "7f4fa3a15e88cd4e421da57e1dbae636f9448f025487875f6b02d1311ca13bbc",
       "source": {
         "type": "ota",
         "repo": "OpenTermsArchive/genai-contrib-versions",
@@ -18,8 +18,8 @@
       }
     },
     "new": {
-      "fetched_at": "2026-11-28T23:30:37+00:00",
-      "content_sha256": "7f4fa3a15e88cd4e421da57e1dbae636f9448f025487875f6b02d1311ca13bbc",
+      "fetched_at": "2026-11-29T17:33:20+00:00",
+      "content_sha256": "e520c9b34dfd8e3309da965b28596f2637f55184f6277e61a89b18388038a622",
       "source": {
         "type": "ota",
         "repo": "OpenTermsArchive/genai-contrib-versions",
