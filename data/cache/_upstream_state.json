@@ -13,13 +13,12 @@
     "linkedin:privacy_policy": "df46749897a8068c4e17423a0e560625fdb95b8e871322451620480a0e0dcb15",
     "snapchat:privacy_policy": "1c81b6b86b86204a940eb971d08adc1056dd0794ee32a74bfe5e8c17c4aad607",
     "x:privacy_policy": "394c641fec41f5cf2d010cf92d9450dad0e37f8b1d2cfa9bd0514b830c7c7a19",
-    "chatgpt:privacy_policy": "ab4dc09df89690f57928cc8f1d657bb5dc08b5eec7aa6ed1a962c7c8ada93ca8",
+    "chatgpt:privacy_policy": "11f1a34b026b32fa44377a42ecb66fd4e80db17633ddc7beb4967fefd8b9954a",
     "llama_api:privacy_policy": "30894f61635527d0d1ab65cc4efca42eae6ed47021015fb601c00fa76c23d38e",
     "claude_ai:privacy_policy": "a75e42ae3bcc094e4fdeb0a325f4f18685d5f321d0fa7e87fd91e192973f1f87"
   },
   "changed_keys": [
-    "instagram:privacy_policy",
-    "snapchat:privacy_policy"
+    "chatgpt:privacy_policy"
   ],
   "failures": []
 }
