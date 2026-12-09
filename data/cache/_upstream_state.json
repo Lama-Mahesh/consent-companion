@@ -9,17 +9,16 @@
     "discord:privacy_policy": "9611cedca35a1d23d3799faa747644fefc6bea2590cc6f8eef8d1fd7ea902917",
     "amazon:privacy_policy": "d822195911c2d941ea3c47e1da2ff99e8995f562a60d811f167dd0b76cd4ff11",
     "facebook:privacy_policy": "0004503bcd58b8cf11bded473705b65306759bb05f49f6823dbdf6f58127dd42",
-    "instagram:privacy_policy": "6e220636e6e80f1ea4472cdc05ec7266ee2325cc0035365a32341cca39ae9fce",
+    "instagram:privacy_policy": "6ab6f8cb78a1cc8b3d1f8c715a4b1b8fd8d2f23af32c18f3dc33693d8ac7ea44",
     "linkedin:privacy_policy": "df46749897a8068c4e17423a0e560625fdb95b8e871322451620480a0e0dcb15",
     "snapchat:privacy_policy": "a160e3d92dd4f251f4f0f0aa0e55e1cf103cdd728857a0d7e0fa785b9b468bef",
     "x:privacy_policy": "394c641fec41f5cf2d010cf92d9450dad0e37f8b1d2cfa9bd0514b830c7c7a19",
-    "chatgpt:privacy_policy": "d7d3f8c19f11e3a9f45d91532cdeb610ce2a670856c60aaf1aaf0c5133ed4b2f",
+    "chatgpt:privacy_policy": "d98b471e7f872916ac7cbf2a7ab6b1d9cb506e89b03efa884916a9162c627fd6",
     "llama_api:privacy_policy": "30894f61635527d0d1ab65cc4efca42eae6ed47021015fb601c00fa76c23d38e",
     "claude_ai:privacy_policy": "a75e42ae3bcc094e4fdeb0a325f4f18685d5f321d0fa7e87fd91e192973f1f87"
   },
   "changed_keys": [
     "instagram:privacy_policy",
-    "snapchat:privacy_policy",
     "chatgpt:privacy_policy"
   ],
   "failures": []
