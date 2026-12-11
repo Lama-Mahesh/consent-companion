@@ -11,15 +11,16 @@
     "facebook:privacy_policy": "0004503bcd58b8cf11bded473705b65306759bb05f49f6823dbdf6f58127dd42",
     "instagram:privacy_policy": "6ab6f8cb78a1cc8b3d1f8c715a4b1b8fd8d2f23af32c18f3dc33693d8ac7ea44",
     "linkedin:privacy_policy": "df46749897a8068c4e17423a0e560625fdb95b8e871322451620480a0e0dcb15",
-    "snapchat:privacy_policy": "6a7f724e7426cce0c9b80f406b8138751a1e0d86591cbd09401fce39c6f9c1df",
+    "snapchat:privacy_policy": "9cc55055b16201eb246428cf99d9a64b2a4ced82460e3e21055e2fb89249aa31",
     "x:privacy_policy": "394c641fec41f5cf2d010cf92d9450dad0e37f8b1d2cfa9bd0514b830c7c7a19",
-    "chatgpt:privacy_policy": "312c3b47c9125527d27fae696411251c6bf62d7b4b7ba34f077a974ca42b2c52",
+    "chatgpt:privacy_policy": "8eabb875f0280e3d4239c7200479cf8154835ba6394b3c724a8591809e74990d",
     "llama_api:privacy_policy": "30894f61635527d0d1ab65cc4efca42eae6ed47021015fb601c00fa76c23d38e",
-    "claude_ai:privacy_policy": "a75e42ae3bcc094e4fdeb0a325f4f18685d5f321d0fa7e87fd91e192973f1f87"
+    "claude_ai:privacy_policy": "c038e0971de87271602f45c74a6785926222a262ef0e138b4cfd6ef0c344c33c"
   },
   "changed_keys": [
     "snapchat:privacy_policy",
-    "chatgpt:privacy_policy"
+    "chatgpt:privacy_policy",
+    "claude_ai:privacy_policy"
   ],
   "failures": []
 }
