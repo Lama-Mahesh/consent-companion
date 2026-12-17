@@ -2,13 +2,13 @@
   "service_id": "chatgpt",
   "doc_type": "privacy_policy",
   "name": "ChatGPT Privacy Policy",
-  "generated_at": "2026-12-16T16:56:03+00:00",
+  "generated_at": "2026-12-17T12:43:02+00:00",
   "mode_requested": "semantic",
   "mode_used": "semantic",
   "provenance": {
     "old": {
-      "fetched_at": "2026-12-16T05:46:54+00:00",
-      "content_sha256": "bb3a97043d3129fa03816002e93caddd82449a882b7fe837188c7d5625abcd96",
+      "fetched_at": "2026-12-16T16:55:56+00:00",
+      "content_sha256": "de18ecfd9e9ca0527cb699fa89b872f3dca0adb789af9a267580fe879559726e",
       "source": {
         "type": "ota",
         "repo": "OpenTermsArchive/genai-contrib-versions",
@@ -18,8 +18,8 @@
       }
     },
     "new": {
-      "fetched_at": "2026-12-16T16:55:56+00:00",
-      "content_sha256": "de18ecfd9e9ca0527cb699fa89b872f3dca0adb789af9a267580fe879559726e",
+      "fetched_at": "2026-12-17T12:42:56+00:00",
+      "content_sha256": "fca1b0ea8dac69b8a2cc5b48089d6f8bdd37e1a81de77d29f70182227fa82ff8",
       "source": {
         "type": "ota",
         "repo": "OpenTermsArchive/genai-contrib-versions",
@@ -41,7 +41,7 @@
       "risk_score": 1.0,
       "similarity": null,
       "old_index": null,
-      "new_index": 111,
+      "new_index": 114,
       "old": null,
       "new": "Services for businesses, such as ChatGPT Team, ChatGPT Enterprise, and our API Platform",
       "explanation": "This section of the policy text has been modified.",
