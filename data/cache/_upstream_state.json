@@ -11,14 +11,14 @@
     "facebook:privacy_policy": "0004503bcd58b8cf11bded473705b65306759bb05f49f6823dbdf6f58127dd42",
     "instagram:privacy_policy": "6ab6f8cb78a1cc8b3d1f8c715a4b1b8fd8d2f23af32c18f3dc33693d8ac7ea44",
     "linkedin:privacy_policy": "df46749897a8068c4e17423a0e560625fdb95b8e871322451620480a0e0dcb15",
-    "snapchat:privacy_policy": "7271f67398ce4ead693f29183e1edd6c465b715619a5608b56f809e6fa21582c",
+    "snapchat:privacy_policy": "d2f99370ab0db9bc10e442883a392f6e2695a23dc9e24984b5b88e05a18577f4",
     "x:privacy_policy": "394c641fec41f5cf2d010cf92d9450dad0e37f8b1d2cfa9bd0514b830c7c7a19",
     "chatgpt:privacy_policy": "956afe7033a3f2092cb9e3c0ac6b97c9ca51a6292f9936c61659d6f8eb4fb20d",
     "llama_api:privacy_policy": "30894f61635527d0d1ab65cc4efca42eae6ed47021015fb601c00fa76c23d38e",
     "claude_ai:privacy_policy": "c038e0971de87271602f45c74a6785926222a262ef0e138b4cfd6ef0c344c33c"
   },
   "changed_keys": [
-    "chatgpt:privacy_policy"
+    "snapchat:privacy_policy"
   ],
   "failures": []
 }
