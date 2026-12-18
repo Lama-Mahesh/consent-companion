@@ -2,13 +2,13 @@
   "service_id": "x",
   "doc_type": "privacy_policy",
   "name": "X (Twitter) Privacy Policy (UK)",
-  "generated_at": "2026-09-22T04:40:41+00:00",
+  "generated_at": "2026-12-18T09:19:54+00:00",
   "mode_requested": "semantic",
   "mode_used": "semantic",
   "provenance": {
     "old": {
-      "fetched_at": "2026-07-16T02:58:04+00:00",
-      "content_sha256": "9ae7e6213425e22bddb70a9b263bf1f370b2a5eae75d8db905b6417d1ec13e30",
+      "fetched_at": "2026-09-22T04:40:35+00:00",
+      "content_sha256": "05d72a86110203847a39c8e3209d8eaf3c22e6d1ab3365c9e9033782fa59678f",
       "source": {
         "type": "ota",
         "repo": "OpenTermsArchive/vlopses-gb-versions",
@@ -18,8 +18,8 @@
       }
     },
     "new": {
-      "fetched_at": "2026-09-22T04:40:35+00:00",
-      "content_sha256": "05d72a86110203847a39c8e3209d8eaf3c22e6d1ab3365c9e9033782fa59678f",
+      "fetched_at": "2026-12-18T09:19:50+00:00",
+      "content_sha256": "8b7d3d1c7912f686cbd41a452fe4ee43f99a5d1239ebf77c18a36ddd2c29aec7",
       "source": {
         "type": "ota",
         "repo": "OpenTermsArchive/vlopses-gb-versions",
@@ -32,18 +32,66 @@
   "engine": {
     "mode": "semantic",
     "model_name": "all-MiniLM-L6-v2",
-    "num_changes": 1
+    "num_changes": 5
   },
   "changes": [
     {
       "category": "Other policy change",
-      "type": "added",
-      "risk_score": 1.0,
-      "similarity": null,
-      "old_index": null,
-      "new_index": 105,
-      "old": null,
-      "new": "Our services are not directed to children, and you may not use our services if you are under the age of 13. You must also be old enough to consent to the processing of your personal data in your country (in some countries we may allow your parent or guardian to do so on your behalf). We do not knowingly collect personal information from children under 13. If you become aware that your child has provided us with personal information without your consent, please contact us here. If we become aware that a child under 13 has provided us with personal information, we take steps to remove such information and terminate the child’s account. You can find additional resources for parents and teens here.",
+      "type": "modified",
+      "risk_score": 1.5,
+      "similarity": 0.9352517127990723,
+      "old_index": 47,
+      "new_index": 46,
+      "old": "Ad partners, developers, and publishers. Our ad and business partners share information with us such as browser cookie IDs, X-generated identifiers, [](https://twitter.com/en/privacy#overlay-chapter2.6.1)mobile device IDs, hashed user information like email addresses, demographic or interest data, and content viewed or actions taken on a website or app. Some of our ad partners, particularly our advertisers, also enable us to collect similar information directly from their website or app by integrating our advertising technology. Information shared by ad partners and affiliates or collected by X from the websites and apps of ad partners and affiliates may be combined with the other information you share with X and that X receives, generates, or infers about you described elsewhere in this Privacy Policy.",
+      "new": "Ad partners, developers, and publishers. Our ad and business partners share information with us such as browser cookie IDs, X-generated identifiers, mobile device IDs, hashed user information like email addresses, demographic or interest data, and content viewed or actions taken on a website or app. Some of our ad partners, particularly our advertisers, also enable us to collect similar information directly from their website or app by integrating our advertising technology. Information shared by ad partners and affiliates or collected by X from the websites and apps of ad partners and affiliates may be combined with the other information you share with X and that X receives, generates, or infers about you described elsewhere in this Privacy Policy.",
+      "explanation": "This section of the policy text has been modified.",
+      "suggested_action": "Read this part of the policy carefully to understand how it affects your data."
+    },
+    {
+      "category": "Other policy change",
+      "type": "modified",
+      "risk_score": 0.5,
+      "similarity": 0.8294029235839844,
+      "old_index": 7,
+      "new_index": 10,
+      "old": "We use your data to make X better",
+      "new": "We use your data to make ‎\\>x<‎ better",
+      "explanation": "This section of the policy text has been modified.",
+      "suggested_action": "Read this part of the policy carefully to understand how it affects your data."
+    },
+    {
+      "category": "Other policy change",
+      "type": "modified",
+      "risk_score": 0.5,
+      "similarity": 0.6139494180679321,
+      "old_index": 93,
+      "new_index": 92,
+      "old": "You can learn more about the information we have collected or inferred about you in [](https://twitter.com/settings/your twitter data)Your X Data and request access to additional information [](https://help.twitter.com/forms/privacy)here.",
+      "new": "You can learn more about the information we have collected or inferred about you in Your X Data and request access to additional information here.",
+      "explanation": "This section of the policy text has been modified.",
+      "suggested_action": "Read this part of the policy carefully to understand how it affects your data."
+    },
+    {
+      "category": "Other policy change",
+      "type": "modified",
+      "risk_score": 0.5,
+      "similarity": 0.8527721166610718,
+      "old_index": 97,
+      "new_index": 96,
+      "old": "You can manage your privacy settings and other account features [](https://twitter.com/settings/account)here. If you change your settings it may take some time for your choices to be fully reflected throughout our systems. You may also notice changes in your X experience or limitations in your ability to access certain features depending on the settings you’ve adjusted. You may also manage additional settings when interacting with certain content and features on different parts of the platform, such as whether a Space is recorded, or whether videos you upload are downloadable by others.",
+      "new": "You can manage your privacy settings and other account features here. If you change your settings it may take some time for your choices to be fully reflected throughout our systems. You may also notice changes in your X experience or limitations in your ability to access certain features depending on the settings you’ve adjusted. You may also manage additional settings when interacting with certain content and features on different parts of the platform, such as whether a Space is recorded, or whether videos you upload are downloadable by others.",
+      "explanation": "This section of the policy text has been modified.",
+      "suggested_action": "Read this part of the policy carefully to understand how it affects your data."
+    },
+    {
+      "category": "Other policy change",
+      "type": "removed",
+      "risk_score": 0.5,
+      "similarity": 0.41589081287384033,
+      "old_index": 104,
+      "new_index": null,
+      "old": "Our services are not directed to children, and you may not use our services if you are under the age of 13. You must also be old enough to consent to the processing of your personal data in your country (in some countries we may allow your parent or guardian to do so on your behalf). We do not knowingly collect personal information from children under 13. If you become aware that your child has provided us with personal information without your consent, please contact us here. If we become aware that a child under 13 has provided us with personal information, we take steps to remove such information and terminate the child’s account. You can find additional resources for parents and teens here.",
+      "new": null,
       "explanation": "This section of the policy text has been modified.",
       "suggested_action": "Read this part of the policy carefully to understand how it affects your data."
     }
