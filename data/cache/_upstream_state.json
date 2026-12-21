@@ -11,14 +11,13 @@
     "facebook:privacy_policy": "0004503bcd58b8cf11bded473705b65306759bb05f49f6823dbdf6f58127dd42",
     "instagram:privacy_policy": "e2d3ea998dba30cc43a8d0ecaf14ab7fa19c80ed8803f53777dbdf08d3621de1",
     "linkedin:privacy_policy": "df46749897a8068c4e17423a0e560625fdb95b8e871322451620480a0e0dcb15",
-    "snapchat:privacy_policy": "5d7d32e239868a9bb32a5859c62443d785d49d8c937e89143e8f5cd57ff96632",
+    "snapchat:privacy_policy": "4d1e12f7c0c83a2b46c39ff7eda0b4ebae5d8cb470455db4c5bc1cf09ff5d972",
     "x:privacy_policy": "3d256ff0df33bc6d4ef9e5340ec3ce418cc1a3c45ea684fa018742a167142c9e",
     "chatgpt:privacy_policy": "956afe7033a3f2092cb9e3c0ac6b97c9ca51a6292f9936c61659d6f8eb4fb20d",
     "llama_api:privacy_policy": "30894f61635527d0d1ab65cc4efca42eae6ed47021015fb601c00fa76c23d38e",
     "claude_ai:privacy_policy": "c038e0971de87271602f45c74a6785926222a262ef0e138b4cfd6ef0c344c33c"
   },
   "changed_keys": [
-    "instagram:privacy_policy",
     "snapchat:privacy_policy"
   ],
   "failures": []
