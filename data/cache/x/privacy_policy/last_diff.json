@@ -2,13 +2,13 @@
   "service_id": "x",
   "doc_type": "privacy_policy",
   "name": "X (Twitter) Privacy Policy (UK)",
-  "generated_at": "2026-12-19T04:39:14+00:00",
+  "generated_at": "2026-12-23T05:31:33+00:00",
   "mode_requested": "semantic",
   "mode_used": "semantic",
   "provenance": {
     "old": {
-      "fetched_at": "2026-12-18T09:19:50+00:00",
-      "content_sha256": "8b7d3d1c7912f686cbd41a452fe4ee43f99a5d1239ebf77c18a36ddd2c29aec7",
+      "fetched_at": "2026-12-19T04:39:09+00:00",
+      "content_sha256": "c4f5a02a0222e128f3ed3d8340882bfe301c852c5958299b75750184c3268b87",
       "source": {
         "type": "ota",
         "repo": "OpenTermsArchive/vlopses-gb-versions",
@@ -18,8 +18,8 @@
       }
     },
     "new": {
-      "fetched_at": "2026-12-19T04:39:09+00:00",
-      "content_sha256": "c4f5a02a0222e128f3ed3d8340882bfe301c852c5958299b75750184c3268b87",
+      "fetched_at": "2026-12-23T05:31:29+00:00",
+      "content_sha256": "c82014c43fbd8e9a3c353c3f1a0ad03ba4e61b9ba3a36206893ce69579c11563",
       "source": {
         "type": "ota",
         "repo": "OpenTermsArchive/vlopses-gb-versions",
