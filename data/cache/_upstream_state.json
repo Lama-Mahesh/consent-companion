@@ -2,24 +2,25 @@
   "version": 1,
   "fingerprints": {
     "reddit:privacy_policy": "3476b2789f0349b6f6095d3e19f5e509677e3052e45ac714863935067f76a97a",
-    "google:privacy_policy": "20a9b6560e75b01ab1b5467e0f335e1e85fa6afc1ae4525ed6ab03f8ecac1456",
+    "google:privacy_policy": "ed811581674d2b3f546a6b0e01fb8ce14cdbc542edd4c1c498becbc7f5506748",
     "twitch:privacy_policy": "29e05da2b4f8fcc40d03b88fb7c2bdb3eb636485e1c514c490b55e42910b6cde",
-    "whatsapp:privacy_policy": "20a9b6560e75b01ab1b5467e0f335e1e85fa6afc1ae4525ed6ab03f8ecac1456",
+    "whatsapp:privacy_policy": "058c26f17d472e17c09b3b0252bfdc12886d8e6a0b1c90d40edc57afdfb65534",
     "netflix:privacy_policy": "f0f5f92d7ff621434b8a56cb6756fdd52639855d18ffd81e27c2d37dd80c9535",
     "discord:privacy_policy": "9611cedca35a1d23d3799faa747644fefc6bea2590cc6f8eef8d1fd7ea902917",
     "amazon:privacy_policy": "d822195911c2d941ea3c47e1da2ff99e8995f562a60d811f167dd0b76cd4ff11",
     "facebook:privacy_policy": "0004503bcd58b8cf11bded473705b65306759bb05f49f6823dbdf6f58127dd42",
     "instagram:privacy_policy": "6ab6f8cb78a1cc8b3d1f8c715a4b1b8fd8d2f23af32c18f3dc33693d8ac7ea44",
     "linkedin:privacy_policy": "df46749897a8068c4e17423a0e560625fdb95b8e871322451620480a0e0dcb15",
-    "snapchat:privacy_policy": "a841628d72ae0be3a89365999be5bbf6c93f1a2b01ca6dffca786023c50e82a2",
+    "snapchat:privacy_policy": "d0585c5942c5dcb2a90e22b3d6eeabc5d2e010c7c30f4fda401709bb0912b5f7",
     "x:privacy_policy": "afebca85bfb94c9151fd429a14207bcc177e88d7df24574417762cc65d3165cc",
     "chatgpt:privacy_policy": "956afe7033a3f2092cb9e3c0ac6b97c9ca51a6292f9936c61659d6f8eb4fb20d",
-    "llama_api:privacy_policy": "20a9b6560e75b01ab1b5467e0f335e1e85fa6afc1ae4525ed6ab03f8ecac1456",
+    "llama_api:privacy_policy": "30894f61635527d0d1ab65cc4efca42eae6ed47021015fb601c00fa76c23d38e",
     "claude_ai:privacy_policy": "c038e0971de87271602f45c74a6785926222a262ef0e138b4cfd6ef0c344c33c"
   },
   "changed_keys": [
     "google:privacy_policy",
     "whatsapp:privacy_policy",
+    "snapchat:privacy_policy",
     "llama_api:privacy_policy"
   ],
   "failures": []
